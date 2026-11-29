@@ -77,6 +77,6 @@ Sağ üstteki **Yeni Oyun (R)** butonu da oyunu sıfırlar.
 
 ## Öğrenci Bilgileri
 
-- **Ad Soyad:** _(doldurulacak)_
-- **Öğrenci No:** _(doldurulacak)_
+- **Ad Soyad:** Şevval Ekmen
+- **Öğrenci No:** 250541080
 - **Ders:** YMH 219 - Nesne Tabanlı Programlama
