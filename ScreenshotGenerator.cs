@@ -25,7 +25,7 @@ internal static class ScreenshotGenerator
         form.Show();
         Application.DoEvents();
 
-        form.PrepareDemoScene(0, false);
+        form.PrepareDemoScene(0, false, ready: true);
         Save(form, Path.Combine(folder, "01-oyun-baslangic.png"));
 
         form.PrepareDemoScene(12, false);

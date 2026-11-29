@@ -311,7 +311,7 @@ public sealed class GameForm : Form
     }
 
     /// <summary>README ekran goruntuleri icin sahneyi hazirlar.</summary>
-    internal void PrepareDemoScene(int score, bool gameOver)
+    internal void PrepareDemoScene(int score, bool gameOver, bool ready = false)
     {
         _state.StartNewGame();
         for (var i = 0; i < score; i++)
@@ -320,6 +320,15 @@ public sealed class GameForm : Form
         }
 
         _obstacles.Clear();
+
+        if (ready)
+        {
+            _state.Status = GameStatus.Ready;
+            _player.Reset(GroundY / 2f - _player.Size.Height / 2f);
+            _frame = 0;
+            return;
+        }
+
         _obstacles.Add(new Obstacle { X = 520f, GapY = 150f });
         _obstacles.Add(new Obstacle { X = 760f, GapY = 250f });
         _player.Reset(GroundY / 2f - 40f);
